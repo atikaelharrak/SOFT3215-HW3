@@ -69,7 +69,3 @@ The loan list should include:
 
 Dependencies follow this order: `presentation` → `business` → `dataaccess` → `storage`.
 
-## References and assistance
-
-- SOFT3215 Software Architecture, Fall 2026, Homework 3 assignment brief.
-- OpenAI ChatGPT assisted with drafting the Java implementation, README, and verification scenario.
