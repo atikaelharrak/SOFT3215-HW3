@@ -4,7 +4,7 @@ import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 
-/** An insertion-ordered table. Reads return immutable values or snapshots. */
+
 public final class MemoryTable<T> {
     private final Map<String, T> rows = new LinkedHashMap<>();
 
